@@ -45,3 +45,10 @@ Thread dump given below
 
 
 
+JConsole & JVisualVM are very good tools to analyse heapdump and Thereaddump
+
+https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html
+***
+
+
+
