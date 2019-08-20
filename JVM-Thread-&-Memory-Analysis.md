@@ -31,8 +31,17 @@ Below are few ways to take Thread Dump
 
 INML71KLJG5J:~ gopal$ jps -v
 
+![jps-v](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/JPS%20-V.png)
+
 Use the extracted PID as the parameter of jstack to obtain a thread dump.
 
 NML71KLJG5J:~ gopal$ jstack -l 62075
+
+![jstack](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/jstack.png)
+
+Thread dump 
+
+![](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/jstack.png)
+
 
 
