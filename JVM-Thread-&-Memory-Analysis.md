@@ -1,0 +1,26 @@
+
+A web server uses tens to hundreds of threads to process a large number of concurrent users. If two or more threads utilize the same resources, a contention between the threads is inevitable, and sometimes deadlock occurs.
+
+**Thread contention** is a status in which one thread is waiting for a lock, held by another thread, to be lifted.
+
+**Deadlock** is a special type of thread contention, in which two or more threads are waiting for the other threads to complete their tasks in order to complete their own tasks. 
+
+_**Thread Status**_
+
+* **NEW**: The thread is created but has not been processed yet.
+
+* **RUNNABLE**: The thread is occupying the CPU and processing a task. (It may be in WAITING status due to the OS's resource distribution.)
+
+* **BLOCKED**: The thread is waiting for a different thread to release its lock in order to get the monitor lock.
+
+* **WAITING**: The thread is waiting by using a wait, join or park method.
+
+* **TIMED_WAITING**: The thread is waiting by using a sleep, wait, join or park method. (The difference from WAITING is that the maximum waiting time is specified by the method parameter, and WAITING can be relieved by time as well as external changes.) 
+
+Threads are classified in to two categories like _**Daemon**_ & _**Non-Daemon**_ Thread. 
+
+Daemon threads existence is around Non-Daemon Threads, When all Non-Daemon threads dies then Daemon threads also automatically closes. Daemon threads is used by JVM to do some back ground processing tasks such as garbage collection.
+
+## Thread Dump Analysis
+
+Thread dump @ a given time shows state of all the Threads at that time , so it is advisable to take 5 to 10 times thread dumps in a interval of 5 seconds interval
