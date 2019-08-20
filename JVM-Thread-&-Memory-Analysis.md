@@ -39,9 +39,9 @@ NML71KLJG5J:~ gopal$ jstack -l 62075
 
 ![jstack](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/jstack.png)
 
-Thread dump 
+Thread dump given below
 
-![](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/jstack.png)
+![](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/ThreadDump-jstack.png)
 
 
 
