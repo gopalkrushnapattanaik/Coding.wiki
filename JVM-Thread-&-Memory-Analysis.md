@@ -1,5 +1,5 @@
 
-A web server uses tens to hundreds of threads to process a large number of concurrent users. If two or more threads utilize the same resources, a contention between the threads is inevitable, and sometimes deadlock occurs.
+A java application uses tens to hundreds of threads to process a large number of concurrent users. If two or more threads utilize the same resources, a contention between the threads is inevitable, and sometimes deadlock occurs.
 
 **Thread contention** is a status in which one thread is waiting for a lock, held by another thread, to be lifted.
 
@@ -23,4 +23,15 @@ Daemon threads existence is around Non-Daemon Threads, When all Non-Daemon threa
 
 ## Thread Dump Analysis
 
-Thread dump @ a given time shows state of all the Threads at that time , so it is advisable to take 5 to 10 times thread dumps in a interval of 5 seconds interval
+Thread dump @ a given time shows state of all the Threads at that time , so it is advisable to take 5 to 10 times thread dumps in a interval of 5 seconds interval.
+
+ **_Taking Thread Dump_**
+
+Below are few ways to take Thread Dump
+
+INML71KLJG5J:~ gopal$ jps -v
+
+
+
+
+
