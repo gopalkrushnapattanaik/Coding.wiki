@@ -50,5 +50,17 @@ JConsole & JVisualVM are very good tools to analyse heapdump and Thereaddump
 https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html
 ***
 
+Here is sample Code that creates a Dead Lock , accessing locks on same set of objects in different order from two separate threads will create Dead Lock.
+
+[https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/deadlock/DeadLockTest.java](Dead Lock Code)
+
+After running the above code lets get the thread dump by executing the below two commands
+
+* jps -v
+* jstack -l <PID>
+
+
+
+
 
 
