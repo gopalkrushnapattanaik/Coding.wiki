@@ -59,10 +59,57 @@ After running the above code lets get the thread dump by executing the below two
 * jps -v
 * jstack  -l  PID
 
-![](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/ThreadDump-DeadLock)
+Thread DUMP ....
+
+https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/ThreadDump-DeadLock
+
+As shown Below the sample Dead lock code is waiting for each other to release Locks ,and the state is "BLOCKED"
+
+``` "Thread-1" #11 prio=5 os_prio=31 tid=0x00007f8719850000 nid=0x5903 waiting for monitor entry [0x00007000060b7000]
+   java.lang.Thread.State: BLOCKED (on object monitor)
+	at com.practice.deadlock.DeadLockTest.lambda$1(DeadLockTest.java:28)
+	- waiting to lock <0x000000076aed8e20> (a java.lang.Class for com.practice.deadlock.A)
+	- locked <0x000000076b168540> (a java.lang.Class for com.practice.deadlock.B)
+	at com.practice.deadlock.DeadLockTest$$Lambda$2/135721597.run(Unknown Source)
+	at java.lang.Thread.run(Thread.java:745)
+
+   Locked ownable synchronizers:
+	- None
+
+"Thread-0" #10 prio=5 os_prio=31 tid=0x00007f8719800800 nid=0x5803 waiting for monitor entry [0x0000700005fb4000]
+   java.lang.Thread.State: BLOCKED (on object monitor)
+	at com.practice.deadlock.DeadLockTest.lambda$0(DeadLockTest.java:16)
+	- waiting to lock <0x000000076b168540> (a java.lang.Class for com.practice.deadlock.B)
+	- locked <0x000000076aed8e20> (a java.lang.Class for com.practice.deadlock.A)
+	at com.practice.deadlock.DeadLockTest$$Lambda$1/531885035.run(Unknown Source)
+	at java.lang.Thread.run(Thread.java:745)
 
 
 
+Found one Java-level deadlock:
+=============================
+"Thread-1":
+  waiting to lock monitor 0x00007f87198056b8 (object 0x000000076aed8e20, a java.lang.Class),
+  which is held by "Thread-0"
+"Thread-0":
+  waiting to lock monitor 0x00007f8719807e98 (object 0x000000076b168540, a java.lang.Class),
+  which is held by "Thread-1"
 
+Java stack information for the threads listed above:
+===================================================
+"Thread-1":
+	at com.practice.deadlock.DeadLockTest.lambda$1(DeadLockTest.java:28)
+	- waiting to lock <0x000000076aed8e20> (a java.lang.Class for com.practice.deadlock.A)
+	- locked <0x000000076b168540> (a java.lang.Class for com.practice.deadlock.B)
+	at com.practice.deadlock.DeadLockTest$$Lambda$2/135721597.run(Unknown Source)
+	at java.lang.Thread.run(Thread.java:745)
+"Thread-0":
+	at com.practice.deadlock.DeadLockTest.lambda$0(DeadLockTest.java:16)
+	- waiting to lock <0x000000076b168540> (a java.lang.Class for com.practice.deadlock.B)
+	- locked <0x000000076aed8e20> (a java.lang.Class for com.practice.deadlock.A)
+	at com.practice.deadlock.DeadLockTest$$Lambda$1/531885035.run(Unknown Source)
+	at java.lang.Thread.run(Thread.java:745)
+
+Found 1 deadlock.```
 
 
