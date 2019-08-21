@@ -57,7 +57,9 @@ Here is sample Code that creates a Dead Lock , accessing locks on same set of ob
 After running the above code lets get the thread dump by executing the below two commands
 
 * jps -v
-* jstack -l <PID>
+* jstack  -l  PID
+
+![](https://github.com/gopalkrushnapattanaik/Coding/blob/master/Thread-Dump/ThreadDump-DeadLock)
 
 
 
